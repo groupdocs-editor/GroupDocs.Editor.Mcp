@@ -10,4 +10,4 @@ With storage folder and license:
 claude mcp add groupdocs-editor -e GROUPDOCS_MCP_STORAGE_PATH=/path/to/documents -e GROUPDOCS_LICENSE_PATH=/path/to/GroupDocs.Total.lic -- dnx GroupDocs.Editor.Mcp --yes
 ```
 
-Pin a version by replacing `GroupDocs.Editor.Mcp` with `GroupDocs.Editor.Mcp@26.10.0`.
+Pin a version by replacing `GroupDocs.Editor.Mcp` with `GroupDocs.Editor.Mcp@26.12.1`.

@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-editor/editor-net-mcp",
   "dockerHubImage": "groupdocs/editor-net-mcp",
   "testsRepo": "groupdocs-editor/GroupDocs.Editor.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Editor.Mcp", "--yes"],
   "env": {

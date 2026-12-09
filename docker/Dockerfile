@@ -33,7 +33,8 @@ LABEL org.opencontainers.image.title="GroupDocs.Editor.Mcp" \
       org.opencontainers.image.description="MCP server exposing GroupDocs.Editor for .NET as AI-callable tools (GetDocumentInfo, ExtractHtml, SaveFromHtml, ReplaceText, GetSupportedFormats, GetFormFields, FillFormFields) — edit Word, Excel, PowerPoint and PDF documents without losing formatting, for Claude, Cursor, GitHub Copilot, and other MCP agents." \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.source="https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp" \
-      org.opencontainers.image.url="https://www.nuget.org/packages/GroupDocs.Editor.Mcp" \
+      org.opencontainers.image.url="https://products.groupdocs.com/editor/mcp/" \
+      org.opencontainers.image.documentation="https://docs.groupdocs.com/editor/mcp/" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="Aspose Pty Ltd"
 

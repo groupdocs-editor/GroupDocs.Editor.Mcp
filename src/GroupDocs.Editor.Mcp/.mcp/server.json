@@ -1,14 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "description": "MCP server for GroupDocs.Editor — edit Word, Excel, PowerPoint and PDF via HTML with AI agents.",
+  "title": "GroupDocs.Editor MCP Server",
+  "websiteUrl": "https://products.groupdocs.com/editor/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/groupdocs-editor/GroupDocs.Editor.Mcp/master/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
   "name": "io.github.groupdocs-editor/groupdocs-editor-mcp",
-  "version": "26.10.0",
+  "version": "26.12.1",
   "packages": [
     {
       "registryType": "nuget",
       "registryBaseUrl": "https://api.nuget.org/v3/index.json",
       "identifier": "GroupDocs.Editor.Mcp",
-      "version": "26.10.0",
+      "version": "26.12.1",
       "transport": {
         "type": "stdio"
       },

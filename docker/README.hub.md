@@ -1,5 +1,7 @@
 # GroupDocs.Editor MCP Server
 
+**[Product page](https://products.groupdocs.com/editor/mcp/)** · [Documentation](https://docs.groupdocs.com/editor/mcp/) · [Source](https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp)
+
 Edit Word, Excel, PowerPoint, PDF and text documents from Claude, Cursor, GitHub Copilot and any
 other MCP client — replace text without losing formatting, round-trip a document (or one worksheet,
 slide or PDF page range) through editable HTML, and fill Word form fields. Runs locally: documents
@@ -42,6 +44,6 @@ Windows and macOS does not need this.
 Without a licence every tool works; edited output starts with an evaluation banner, saved workbooks
 gain an extra worksheet, and only the first 2 PDF pages, worksheets and slides can be edited.
 
-- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.10.0`).
+- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.12.1`).
 - Source and docs: https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp
 - NuGet (`dnx GroupDocs.Editor.Mcp --yes`): https://www.nuget.org/packages/GroupDocs.Editor.Mcp

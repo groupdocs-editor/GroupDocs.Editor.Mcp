@@ -4,7 +4,7 @@ MCP server for GroupDocs.Editor — edit Word, Excel, PowerPoint and PDF via HTM
 
 ## Install
 
-- dnx (recommended): dnx GroupDocs.Editor.Mcp --yes   (pin: GroupDocs.Editor.Mcp@26.10.0)
+- dnx (recommended): dnx GroupDocs.Editor.Mcp --yes   (pin: GroupDocs.Editor.Mcp@26.12.1)
 - Docker: docker run --rm -i -v "$(pwd)/documents:/data" ghcr.io/groupdocs-editor/editor-net-mcp:latest   (Linux hosts: add --user "$(id -u):$(id -g)")
 - Global tool: dotnet tool install -g GroupDocs.Editor.Mcp   then   groupdocs-editor-mcp
 - Client key: groupdocs-editor · MCP Registry: io.github.groupdocs-editor/groupdocs-editor-mcp
@@ -53,6 +53,8 @@ None beyond fonts: no libgdiplus. Linux needs libfontconfig1 + ttf-mscorefonts-i
 
 ## Links
 
+- Product page: https://products.groupdocs.com/editor/mcp/
+- Documentation: https://docs.groupdocs.com/editor/mcp/ (Markdown: https://docs.groupdocs.com/editor/mcp.md)
 - Source: https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp
 - Tests and how-to guides: https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp.Tests
 - NuGet: https://www.nuget.org/packages/GroupDocs.Editor.Mcp
